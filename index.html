@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Awir Hydraulics & Tipper Repair | Dubai's Premier Fleet Maintenance</title>
+    <meta name="description" content="24/7 hydraulic cylinder refitting, hose crimping & valve calibration for tipper trucks in Al Awir, Dubai. Emergency field repair for fleet managers.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Three.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Particle Overlay -->
+    <div id="particles-overlay"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="20" cy="20" r="18" stroke="#E63946" stroke-width="2.5" fill="none"/>
+                        <path d="M14 12 L14 28 L18 28 L18 22 L22 22 L22 28 L26 28 L26 12 L22 12 L22 18 L18 18 L18 12 Z" fill="#E63946"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <span class="logo-primary">AL AWIR</span>
+                    <span class="logo-secondary">HYDRAULICS</span>
+                </div>
+            </a>
+            <div class="nav-links" id="nav-links">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#automation" class="nav-link">Smart Capture</a>
+                <a href="#stats" class="nav-link">Track Record</a>
+                <a href="#team" class="nav-link">Team</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="tel:+97142873319" class="nav-emergency-btn">
+                    <span class="pulse-dot"></span>
+                    <i data-lucide="phone-call" class="icon-sm"></i>
+                    EMERGENCY
+                </a>
+                <button class="nav-toggle" id="nav-toggle" aria-label="Menu">
+                    <span></span><span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div id="three-canvas" class="hero-canvas"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-badge">
+                <i data-lucide="shield-check" class="icon-sm"></i>
+                <span>Trusted by 200+ Fleet Operators in Dubai</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Heavy-Duty</span>
+                <span class="title-line title-accent">Hydraulic</span>
+                <span class="title-line">Repair Specialists</span>
+            </h1>
+            <p class="hero-subtitle">
+                24/7 emergency cylinder refitting, hose crimping & valve calibration for tipper trucks along the Al Awir transport corridor. <strong>Under 60-minute field response.</strong>
+            </p>
+            <div class="hero-actions">
+                <a href="tel:+97142873319" class="btn btn-primary btn-pulse">
+                    <i data-lucide="phone" class="icon-sm"></i>
+                    Call Now — +971 4 287 3319
+                </a>
+                <a href="#services" class="btn btn-glass">
+                    <i data-lucide="wrench" class="icon-sm"></i>
+                    View Services
+                </a>
+            </div>
+            <div class="hero-stats-row">
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-count="15">0</span><span class="hero-stat-suffix">+</span>
+                    <span class="hero-stat-label">Years Experience</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-count="200">0</span><span class="hero-stat-suffix">+</span>
+                    <span class="hero-stat-label">Fleet Clients</span>
+                </div>
+                <div class="hero-stat-divider"></div>
+                <div class="hero-stat">
+                    <span class="hero-stat-value" data-count="60">0</span><span class="hero-stat-suffix">min</span>
+                    <span class="hero-stat-label">Avg. Response</span>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>SCROLL</span>
+        </div>
+    </section>
+
+    <!-- Pressure Gauge Divider -->
+    <div class="section-divider">
+        <div class="gauge-container">
+            <div class="gauge">
+                <div class="gauge-fill"></div>
+                <div class="gauge-label">SYSTEM PRESSURE</div>
+                <div class="gauge-value">3200 PSI</div>
+            </div>
+        </div>
+        <div class="divider-line"></div>
+    </div>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <i data-lucide="settings" class="icon-xs"></i>
+                    CORE CAPABILITIES
+                </span>
+                <h2 class="section-title">Industrial-Grade <span class="text-accent">Hydraulic Services</span></h2>
+                <p class="section-desc">From emergency field repairs to complete system overhauls — we keep Dubai's heaviest fleets moving.</p>
+            </div>
+            <div class="services-grid">
+                <!-- Service Card 1 -->
+                <div class="service-card glass-card" data-tilt>
+                    <div class="card-glow card-glow-red"></div>
+                    <div class="card-icon">
+                        <div class="icon-ring">
+                            <svg viewBox="0 0 60 60" class="gear-icon">
+                                <path d="M30 10 L33 4 L27 4 Z M30 50 L33 56 L27 56 Z M10 30 L4 33 L4 27 Z M50 30 L56 33 L56 27 Z M16 16 L11 11 L14 14 Z M44 44 L49 49 L46 46 Z M16 44 L11 49 L14 46 Z M44 16 L49 11 L46 14 Z" fill="#E63946" opacity="0.3"/>
+                                <circle cx="30" cy="30" r="16" stroke="#E63946" stroke-width="2" fill="none"/>
+                                <circle cx="30" cy="30" r="8" stroke="#E63946" stroke-width="2" fill="rgba(230,57,70,0.1)"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Cylinder Refitting</h3>
+                    <p class="card-desc">Heavy tipper-bed cylinder removal, seal replacement, and precision re-boring. Multi-stage telescopic systems rebuilt to OEM specifications.</p>
+                    <ul class="card-features">
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Telescopic cylinder rebuilds</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Chrome rod re-machining</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Seal kit replacement</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="card-tag">MOST REQUESTED</span>
+                        <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+
+                <!-- Service Card 2 -->
+                <div class="service-card glass-card" data-tilt>
+                    <div class="card-glow card-glow-blue"></div>
+                    <div class="card-icon">
+                        <div class="icon-ring icon-ring-blue">
+                            <svg viewBox="0 0 60 60" class="hose-icon">
+                                <path d="M10 50 Q10 30 25 25 Q40 20 40 10" stroke="#3A86FF" stroke-width="3" fill="none" stroke-linecap="round"/>
+                                <circle cx="10" cy="50" r="5" fill="#3A86FF" opacity="0.3"/>
+                                <circle cx="40" cy="10" r="5" fill="#3A86FF" opacity="0.3"/>
+                                <path d="M8 48 L12 52" stroke="#3A86FF" stroke-width="2"/>
+                                <path d="M38 8 L42 12" stroke="#3A86FF" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Hose Crimping</h3>
+                    <p class="card-desc">Commercial hydraulic hose fabrication and crimping. High-pressure rated assemblies made on-site with Gates and Parker fittings.</p>
+                    <ul class="card-features">
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Up to 6000 PSI rating</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> On-site mobile crimping</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> SAE & Metric standards</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="card-tag card-tag-blue">RAPID SERVICE</span>
+                        <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+
+                <!-- Service Card 3 -->
+                <div class="service-card glass-card" data-tilt>
+                    <div class="card-glow card-glow-green"></div>
+                    <div class="card-icon">
+                        <div class="icon-ring icon-ring-green">
+                            <svg viewBox="0 0 60 60" class="valve-icon">
+                                <rect x="18" y="22" width="24" height="16" rx="3" stroke="#2EC4B6" stroke-width="2" fill="none"/>
+                                <line x1="30" y1="10" x2="30" y2="22" stroke="#2EC4B6" stroke-width="2"/>
+                                <circle cx="30" cy="10" r="4" stroke="#2EC4B6" stroke-width="2" fill="rgba(46,196,182,0.1)"/>
+                                <line x1="10" y1="30" x2="18" y2="30" stroke="#2EC4B6" stroke-width="2"/>
+                                <line x1="42" y1="30" x2="50" y2="30" stroke="#2EC4B6" stroke-width="2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3 class="card-title">Valve Calibration</h3>
+                    <p class="card-desc">High-pressure system valve diagnostics and precision calibration. Tipping valves, relief valves, and flow control units tested to spec.</p>
+                    <ul class="card-features">
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Digital pressure testing</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Flow rate optimization</li>
+                        <li><i data-lucide="check-circle-2" class="icon-xs"></i> Safety compliance cert.</li>
+                    </ul>
+                    <div class="card-footer">
+                        <span class="card-tag card-tag-green">PRECISION</span>
+                        <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Emergency CTA Banner -->
+    <section class="emergency-banner">
+        <div class="container">
+            <div class="emergency-content glass-card-dark">
+                <div class="emergency-left">
+                    <div class="emergency-icon-wrap">
+                        <div class="emergency-pulse-ring"></div>
+                        <div class="emergency-pulse-ring delay-1"></div>
+                        <div class="emergency-pulse-ring delay-2"></div>
+                        <i data-lucide="siren" class="emergency-icon"></i>
+                    </div>
+                    <div>
+                        <h3 class="emergency-title">Hydraulic Failure on the Road?</h3>
+                        <p class="emergency-desc">Our mobile unit reaches anywhere on Al Awir transport route in under 60 minutes. Call now for immediate dispatch.</p>
+                    </div>
+                </div>
+                <div class="emergency-right">
+                    <a href="tel:+97142873319" class="btn btn-emergency">
+                        <i data-lucide="phone" class="icon-sm"></i>
+                        +971 4 287 3319
+                    </a>
+                    <span class="emergency-available">
+                        <span class="live-dot"></span> Available 24/7
+                    </span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Missed-Call Text-Back Automation Section -->
+    <section class="automation" id="automation">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <i data-lucide="bot" class="icon-xs"></i>
+                    SMART LEAD CAPTURE
+                </span>
+                <h2 class="section-title">Never Miss a <span class="text-accent">Fleet Emergency</span> Again</h2>
+                <p class="section-desc">Missed-call text-back automation captures every desperate fleet manager call — even when your crew is elbow-deep in hydraulic fluid.</p>
+            </div>
+
+            <div class="automation-layout">
+                <!-- Phone Mockup -->
+                <div class="phone-mockup-container">
+                    <div class="phone-mockup">
+                        <div class="phone-notch"></div>
+                        <div class="phone-screen">
+                            <div class="phone-status-bar">
+                                <span>9:41</span>
+                                <div class="phone-status-icons">
+                                    <span>●●●●</span>
+                                    <span>WiFi</span>
+                                    <span>100%</span>
+                                </div>
+                            </div>
+                            <div class="sms-conversation">
+                                <div class="sms-header">
+                                    <div class="sms-avatar">AH</div>
+                                    <div>
+                                        <div class="sms-sender">Al Awir Hydraulics</div>
+                                        <div class="sms-number">+971 4 287 3319</div>
+                                    </div>
+                                </div>
+                                <div class="sms-messages">
+                                    <div class="sms-bubble sms-missed">
+                                        <i data-lucide="phone-missed" class="icon-xs"></i>
+                                        <span>Missed call from Fleet Manager</span>
+                                        <span class="sms-time">9:15 AM</span>
+                                    </div>
+                                    <div class="sms-bubble sms-outgoing sms-animate-1">
+                                        <p>Thanks for calling Al Awir Hydraulics! 🔧 We're currently on a job but your call is important.</p>
+                                        <p class="sms-bold">Reply with your issue:</p>
+                                        <p>1️⃣ Cylinder leak/failure<br>2️⃣ Hose burst<br>3️⃣ Valve malfunction<br>4️⃣ Other emergency</p>
+                                        <span class="sms-time">9:15 AM · Auto</span>
+                                    </div>
+                                    <div class="sms-bubble sms-incoming sms-animate-2">
+                                        <p>1 - Tipper cylinder stuck midway, truck #47 on Al Awir Road near the weighbridge</p>
+                                        <span class="sms-time">9:16 AM</span>
+                                    </div>
+                                    <div class="sms-bubble sms-outgoing sms-animate-3">
+                                        <p>🚨 EMERGENCY DISPATCH TRIGGERED</p>
+                                        <p>Technician Rashid has been notified. ETA: <strong>45 minutes</strong> to your location.</p>
+                                        <p>Track live: <span class="sms-link">awirhydraulics.link/track47</span></p>
+                                        <span class="sms-time">9:16 AM · Auto</span>
+                                    </div>
+                                    <div class="sms-bubble sms-incoming sms-animate-4">
+                                        <p>Perfect, truck is parked on the shoulder. Thanks! 👍</p>
+                                        <span class="sms-time">9:17 AM</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Automation Features -->
+                <div class="automation-features">
+                    <div class="auto-feature glass-card-sm">
+                        <div class="auto-feature-num">01</div>
+                        <div>
+                            <h4>Instant Text-Back</h4>
+                            <p>Missed call triggers an automated SMS within 5 seconds. Callers self-select their issue type for faster triage.</p>
+                        </div>
+                    </div>
+                    <div class="auto-feature glass-card-sm">
+                        <div class="auto-feature-num">02</div>
+                        <div>
+                            <h4>Smart Dispatch</h4>
+                            <p>AI routes emergency tickets to the nearest available technician. Location-aware ETA sent to the fleet manager automatically.</p>
+                        </div>
+                    </div>
+                    <div class="auto-feature glass-card-sm">
+                        <div class="auto-feature-num">03</div>
+                        <div>
+                            <h4>Google Ads Integration</h4>
+                            <p>Targeted Search Ads capture fleet managers searching "hydraulic repair near me" along Al Awir route. Every click funnels into your CRM.</p>
+                        </div>
+                    </div>
+                    <div class="auto-feature glass-card-sm">
+                        <div class="auto-feature-num">04</div>
+                        <div>
+                            <h4>Lead Dashboard</h4>
+                            <p>Real-time analytics: missed calls recovered, jobs dispatched, revenue attributed. Know your ROI to the dirham.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Conversion Stats -->
+            <div class="conversion-stats">
+                <div class="conv-stat glass-card-sm">
+                    <div class="conv-stat-value text-red">94%</div>
+                    <div class="conv-stat-label">Missed Calls Recovered</div>
+                </div>
+                <div class="conv-stat glass-card-sm">
+                    <div class="conv-stat-value text-blue">3.2x</div>
+                    <div class="conv-stat-label">More Jobs Booked</div>
+                </div>
+                <div class="conv-stat glass-card-sm">
+                    <div class="conv-stat-value text-green">< 5s</div>
+                    <div class="conv-stat-label">Auto-Reply Time</div>
+                </div>
+                <div class="conv-stat glass-card-sm">
+                    <div class="conv-stat-value text-accent">47%</div>
+                    <div class="conv-stat-label">Google Ads CTR Boost</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats / Track Record -->
+    <section class="stats" id="stats">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <i data-lucide="bar-chart-3" class="icon-xs"></i>
+                    TRACK RECORD
+                </span>
+                <h2 class="section-title">Built on <span class="text-accent">Trust & Tonnage</span></h2>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card glass-card" data-tilt>
+                    <div class="stat-icon-wrap">
+                        <i data-lucide="truck" class="stat-icon"></i>
+                    </div>
+                    <div class="stat-number" data-count="4800">0</div>
+                    <div class="stat-label">Vehicles Serviced</div>
+                    <div class="stat-bar"><div class="stat-bar-fill" style="width:92%"></div></div>
+                </div>
+                <div class="stat-card glass-card" data-tilt>
+                    <div class="stat-icon-wrap stat-icon-blue">
+                        <i data-lucide="clock" class="stat-icon"></i>
+                    </div>
+                    <div class="stat-number" data-count="98">0</div>
+                    <div class="stat-label">% On-Time Completion</div>
+                    <div class="stat-bar"><div class="stat-bar-fill stat-bar-blue" style="width:98%"></div></div>
+                </div>
+                <div class="stat-card glass-card" data-tilt>
+                    <div class="stat-icon-wrap stat-icon-green">
+                        <i data-lucide="repeat" class="stat-icon"></i>
+                    </div>
+                    <div class="stat-number" data-count="87">0</div>
+                    <div class="stat-label">% Repeat Clients</div>
+                    <div class="stat-bar"><div class="stat-bar-fill stat-bar-green" style="width:87%"></div></div>
+                </div>
+                <div class="stat-card glass-card" data-tilt>
+                    <div class="stat-icon-wrap stat-icon-amber">
+                        <i data-lucide="zap" class="stat-icon"></i>
+                    </div>
+                    <div class="stat-number" data-count="1200">0</div>
+                    <div class="stat-label">Emergency Dispatches</div>
+                    <div class="stat-bar"><div class="stat-bar-fill stat-bar-amber" style="width:85%"></div></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">
+                    <i data-lucide="users" class="icon-xs"></i>
+                    THE CREW
+                </span>
+                <h2 class="section-title">Led by <span class="text-accent">Rashid Miah</span></h2>
+                <p class="section-desc">5 skilled technicians specializing in heavy hydraulic systems, serving the Al Awir industrial corridor.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-card glass-card">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder">RM</div>
+                    </div>
+                    <h4>Rashid Miah</h4>
+                    <p class="team-role">Mechanical Lead</p>
+                    <p class="team-desc">15+ years in heavy hydraulic systems. Specialist in multi-stage telescopic cylinder rebuilds.</p>
+                    <div class="team-skills">
+                        <span>Cylinders</span><span>Diagnostics</span><span>Fleet Mgmt</span>
+                    </div>
+                </div>
+                <div class="team-card glass-card">
+                    <div class="team-avatar">
+                        <div class="avatar-placeholder avatar-blue">TM</div>
+                    </div>
+                    <h4>Technical Team</h4>
+                    <p class="team-role">4 Certified Technicians</p>
+                    <p class="team-desc">Skilled in hose crimping, valve calibration, and on-site emergency field restorations.</p>
+                    <div class="team-skills">
+                        <span>Crimping</span><span>Valves</span><span>Field Repair</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <span class="section-tag">
+                        <i data-lucide="map-pin" class="icon-xs"></i>
+                        GET IN TOUCH
+                    </span>
+                    <h2 class="section-title">Ready to Keep Your <span class="text-accent">Fleet Moving?</span></h2>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap">
+                                <i data-lucide="map-pin" class="icon-sm"></i>
+                            </div>
+                            <div>
+                                <h5>Workshop Location</h5>
+                                <p>Al Awir Industrial Area, Dubai, UAE</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap">
+                                <i data-lucide="phone" class="icon-sm"></i>
+                            </div>
+                            <div>
+                                <h5>Emergency Hotline</h5>
+                                <p><a href="tel:+97142873319">+971 4 287 3319</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap">
+                                <i data-lucide="mail" class="icon-sm"></i>
+                            </div>
+                            <div>
+                                <h5>Email</h5>
+                                <p><a href="mailto:awirhydraulics@gmail.com">awirhydraulics@gmail.com</a></p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon-wrap">
+                                <i data-lucide="clock" class="icon-sm"></i>
+                            </div>
+                            <div>
+                                <h5>Working Hours</h5>
+                                <p>24/7 Emergency Service<br>Workshop: Sat–Thu 7AM–8PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap glass-card">
+                    <h3>Request Service Quote</h3>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="Fleet Manager Name" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+971 XX XXX XXXX" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Service Required</label>
+                            <select required>
+                                <option value="">Select service type</option>
+                                <option>Cylinder Refitting</option>
+                                <option>Hose Crimping</option>
+                                <option>Valve Calibration</option>
+                                <option>Emergency Field Repair</option>
+                                <option>Fleet Maintenance Contract</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Fleet Size</label>
+                            <select>
+                                <option value="">Number of vehicles</option>
+                                <option>1-5 vehicles</option>
+                                <option>6-20 vehicles</option>
+                                <option>21-50 vehicles</option>
+                                <option>50+ vehicles</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label>Describe Your Issue</label>
+                            <textarea rows="3" placeholder="E.g., Tipper bed cylinder leaking on truck #12..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full">
+                            <i data-lucide="send" class="icon-sm"></i>
+                            Submit Request
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-brand">
+                    <div class="nav-logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="20" cy="20" r="18" stroke="#E63946" stroke-width="2.5" fill="none"/>
+                                <path d="M14 12 L14 28 L18 28 L18 22 L22 22 L22 28 L26 28 L26 12 L22 12 L22 18 L18 18 L18 12 Z" fill="#E63946"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <span class="logo-primary">AL AWIR</span>
+                            <span class="logo-secondary">HYDRAULICS & TIPPER REPAIR</span>
+                        </div>
+                    </div>
+                    <p>Dubai's trusted heavy hydraulic repair specialists since 2010. Serving the Al Awir transport corridor with 24/7 emergency support.</p>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Services</h5>
+                    <a href="#services">Cylinder Refitting</a>
+                    <a href="#services">Hose Crimping</a>
+                    <a href="#services">Valve Calibration</a>
+                    <a href="#contact">Emergency Repair</a>
+                </div>
+                <div class="footer-links-group">
+                    <h5>Company</h5>
+                    <a href="#team">Our Team</a>
+                    <a href="#stats">Track Record</a>
+                    <a href="#automation">Smart Capture</a>
+                    <a href="#contact">Contact</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Al Awir Hydraulics & Tipper Repair. All rights reserved.</p>
+                <p>Al Awir Industrial Area, Dubai, UAE</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Emergency Button (Mobile) -->
+    <a href="tel:+97142873319" class="floating-emergency" id="floating-btn">
+        <div class="floating-pulse"></div>
+        <i data-lucide="phone-call" class="icon-md"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
